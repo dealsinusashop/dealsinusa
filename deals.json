@@ -1,5 +1,89 @@
 [
   {
+    "title": "Amazon 2026 Cyber Monday \u2013 Day 2: AirPods Max 2 now $150 off, up to 50% off stocking stuffers, much more",
+    "price": "$150",
+    "source_url": "https://9to5toys.com/2026/11/29/amazon-2026-cyber-monday-new-deals/",
+    "source": "9to5Toys",
+    "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Amazon-Cyber-Monday-Day-2-new-deals-2026.jpg",
+    "id": "d9be4291367272a489b9326d3db0bc7b",
+    "amazon_url": "https://www.amazon.com/dp/B0FWD1LX4C?tag=dealsinusa0ab-20",
+    "asin": "B0FWD1LX4C",
+    "store": "Amazon",
+    "posted_at": "2026-11-29T07:13:13.750194"
+  },
+  {
+    "title": "BIC Soleil Razor 4-Pack Just $1.90 Shipped on Amazon (Great for Travel!)",
+    "price": "$1.90",
+    "source_url": "https://hip2save.com/deals/bic-soleil-razors/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B09NC9TNJM.01.LZZZZZZZ.jpg",
+    "id": "f27b5f963ba4b9d50f49e80e1c7d9e10",
+    "amazon_url": "https://www.amazon.com/dp/B09NC9TNJM?tag=dealsinusa0ab-20",
+    "asin": "B09NC9TNJM",
+    "store": "Amazon",
+    "posted_at": "2026-11-29T07:13:15.510524"
+  },
+  {
+    "title": "TWO Nerds Juicy Gummy Clusters Bags Only $5.98 on Amazon (Easy Stocking Stuffers)",
+    "price": "$5.98",
+    "source_url": "https://hip2save.com/deals/nerds-gummy-clusters/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0GVL16XZV.01.LZZZZZZZ.jpg",
+    "id": "9d4938cb7bafe365ee9ca723a6fcd1da",
+    "amazon_url": "https://www.amazon.com/dp/B0GVL16XZV?tag=dealsinusa0ab-20",
+    "asin": "B0GVL16XZV",
+    "store": "Amazon",
+    "posted_at": "2026-11-29T07:13:16.872943"
+  },
+  {
+    "title": "*HOT* $56 Worth of Sol de Janeiro UNDER $19 Shipped on Amazon",
+    "price": "$56",
+    "source_url": "https://hip2save.com/deals/sol-de-janeiro-sets/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0DS6L2L3D.01.LZZZZZZZ.jpg",
+    "id": "29e16e4f1a67143ebbceca11c53b9232",
+    "amazon_url": "https://www.amazon.com/dp/B0DS6L2L3D?tag=dealsinusa0ab-20",
+    "asin": "B0DS6L2L3D",
+    "store": "Amazon",
+    "posted_at": "2026-11-29T07:13:18.815522"
+  },
+  {
+    "title": "$65 Worth of Touchland Sprays Just $25.80 Shipped on Amazon \u2013 Lightning Deal!",
+    "price": "$65",
+    "source_url": "https://hip2save.com/deals/amazon-touchland/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0DWC889LR.01.LZZZZZZZ.jpg",
+    "id": "171685c24ee65f708e1e6937224420f9",
+    "amazon_url": "https://www.amazon.com/dp/B0DWC889LR?tag=dealsinusa0ab-20",
+    "asin": "B0DWC889LR",
+    "store": "Amazon",
+    "posted_at": "2026-11-29T07:13:20.482347"
+  },
+  {
+    "title": "iPhone Fast Charging Lightning Cables 3-Pack ONLY $3.99 Shipped for Prime Members",
+    "price": "$3.99",
+    "source_url": "https://hip2save.com/deals/iphone-lightning-charging-cables/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0CD7V3HBR.01.LZZZZZZZ.jpg",
+    "id": "180c6a3101d03ea22efa5e9c0575042f",
+    "amazon_url": "https://www.amazon.com/dp/B0CD7V3HBR?tag=dealsinusa0ab-20",
+    "asin": "B0CD7V3HBR",
+    "store": "Amazon",
+    "posted_at": "2026-11-29T07:13:22.480715"
+  },
+  {
+    "title": "These Wide Leg Pants on Amazon Look & Feel Like Vuori (But Cost $90 LESS!)",
+    "price": "$90",
+    "source_url": "https://hip2save.com/deals/amazon-womens-wide-leg-pants/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0H2GW6VDW.01.LZZZZZZZ.jpg",
+    "id": "15278ff179fc727b8184a82cedbb1dec",
+    "amazon_url": "https://www.amazon.com/dp/B0H2GW6VDW?tag=dealsinusa0ab-20",
+    "asin": "B0H2GW6VDW",
+    "store": "Amazon",
+    "posted_at": "2026-11-29T07:13:24.304636"
+  },
+  {
     "title": "The Viral Butter Squishies Are 50% Off on Amazon \u2013 Fun Stocking Stuffer",
     "price": "$7.99",
     "source_url": "https://hip2save.com/deals/butter-squishy/",
@@ -252,42 +336,6 @@
     "posted_at": "2026-11-28T21:04:48.233123"
   },
   {
-    "title": "Kitsch Hair Perfume Just $10.49 Shipped on Amazon (Reg. $20)",
-    "price": "$10.49",
-    "source_url": "https://hip2save.com/deals/kitsch-hair-perfume/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0DXWK9X6P.01.LZZZZZZZ.jpg",
-    "id": "b0be7fde91318304416d56d0335e6c19",
-    "amazon_url": "https://www.amazon.com/dp/B0DXWK9X6P?tag=dealsinusa0ab-20",
-    "asin": "B0DXWK9X6P",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T20:03:39.252692"
-  },
-  {
-    "title": "Travel Sewing Kit Only $5 on Amazon (Reg. $10)",
-    "price": "$5",
-    "source_url": "https://hip2save.com/deals/artika-sewing-kit/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B015KM765Y.01.LZZZZZZZ.jpg",
-    "id": "8f0366df27bf21eba8fbaedbffc7593c",
-    "amazon_url": "https://www.amazon.com/dp/B015KM765Y?tag=dealsinusa0ab-20",
-    "asin": "B015KM765Y",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T20:03:40.770527"
-  },
-  {
-    "title": "Up to 40% Off LEGO Sets on Target.com | Star Wars, Fortnite, Minecraft, & More",
-    "price": "$37.19",
-    "source_url": "https://hip2save.com/deals/target-lego-sale/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0FMYX39ZT.01.LZZZZZZZ.jpg",
-    "id": "f9c2c0a0ef3bf1cc62ec3a6b6fe5698d",
-    "amazon_url": "https://www.amazon.com/dp/B0FMYX39ZT?tag=dealsinusa0ab-20",
-    "asin": "B0FMYX39ZT",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T20:03:42.992217"
-  },
-  {
     "title": "Apple $100 eGift Card with $15 Amazon Gift Card for $100",
     "price": "$100",
     "source_url": "https://www.amazon.com/promotion/psp/A3H4M7R4XXJML0",
@@ -298,42 +346,6 @@
     "asin": "B0DVBL912R",
     "store": "Amazon",
     "posted_at": "2026-11-28T19:02:37.948208"
-  },
-  {
-    "title": "Miss Mouth\u2019s Stain Treater 3-Pack Just $11 Shipped on Amazon (UNDER $4 Each!)",
-    "price": "$11",
-    "source_url": "https://hip2save.com/deals/miss-mouths-stain-treater/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B07QQ3M74T.01.LZZZZZZZ.jpg",
-    "id": "f84c6408a083d350fe928c32a8474173",
-    "amazon_url": "https://www.amazon.com/dp/B07QQ3M74T?tag=dealsinusa0ab-20",
-    "asin": "B07QQ3M74T",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T19:02:51.702380"
-  },
-  {
-    "title": "SkinnyPop Elf Maple Syrup Popcorn Just $2.91 on Amazon (Buddy Approved!)",
-    "price": "$2.91",
-    "source_url": "https://hip2save.com/deals/skinny-pop-popcorn/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0GYVDHSSZ.01.LZZZZZZZ.jpg",
-    "id": "3a44534f928dff95056fd017534d6d16",
-    "amazon_url": "https://www.amazon.com/dp/B0GYVDHSSZ?tag=dealsinusa0ab-20",
-    "asin": "B0GYVDHSSZ",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T19:02:53.191075"
-  },
-  {
-    "title": "The Cutest Way to Give a Gift Card | Only $11 on Amazon!",
-    "price": "$11",
-    "source_url": "https://hip2save.com/deals/amazon-gift-card-snow-globe/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B007VCVCHK.01.LZZZZZZZ.jpg",
-    "id": "6a264f136ff9ceba628d8e9de0cba2c8",
-    "amazon_url": "https://www.amazon.com/dp/B007VCVCHK?tag=dealsinusa0ab-20",
-    "asin": "B007VCVCHK",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T19:02:55.032867"
   },
   {
     "title": "Apple AirPods Pro 3 Active Noise Cancellation Wireless Earbuds $149.00",
@@ -708,18 +720,6 @@
     "posted_at": "2026-11-28T14:58:06.261137"
   },
   {
-    "title": "One4all Ultimate Physical Gift Card $100.00",
-    "price": "$100.00",
-    "source_url": "https://www.amazon.com/gp/product/B0FXWNN73L/ref=ox_sc_act_image_1?smid=ATVPDKIKX0DER&th=1",
-    "source": "TechBargains",
-    "image": "https://www.techbargains.com/imagery/deals/275085.1795890020.fit_lim.size_125x125.png",
-    "id": "1089f9162b67b970f2277d77f9dd2686",
-    "amazon_url": "https://www.amazon.com/dp/B0FXWNN73L?tag=dealsinusa0ab-20",
-    "asin": "B0FXWNN73L",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T14:58:07.483861"
-  },
-  {
     "title": "STILL LIVE: Crazy Black Friday MacBook deals on M6 MacBook Pro $250 off, M5 Air $400 off, PROLED, more",
     "price": "$250",
     "source_url": "https://9to5toys.com/2026/11/28/black-friday-macbook-deals-m6-pro-m5-air-proled/",
@@ -898,18 +898,6 @@
     "asin": "B0DQNKM25Y",
     "store": "Amazon",
     "posted_at": "2026-11-27T11:28:39.586310"
-  },
-  {
-    "title": "Titanium magnetic clasp, textured nylon, more headline Aulumu\u2019s C03 Apple Watch band at $48 (Reg. $60)",
-    "price": "$48",
-    "source_url": "https://9to5toys.com/2026/11/27/aulumu-c03-titanium-nylon-apple-watch-band/",
-    "source": "9to5Toys",
-    "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Aulumu-C03-Titanium-Buckle-Nylon-Apple-Watch-Band-c9b10c.webp",
-    "id": "bddeb6546062f073ca3fa83030a6769c",
-    "amazon_url": "https://www.amazon.com/dp/B0G23444B4?tag=dealsinusa0ab-20",
-    "asin": "B0G23444B4",
-    "store": "Amazon",
-    "posted_at": "2026-11-27T11:28:41.290153"
   },
   {
     "title": "Spirograph Jr. Jumbo Sized Gears Classic Retro Toy \u2013 Just $13.05!",
