@@ -1,5 +1,101 @@
 [
   {
+    "title": "Cuisinart Programmable Coffee Maker with 14-Cup Glass Carafe $56.95",
+    "price": "$56.95",
+    "source_url": "https://www.amazon.com/gp/product/B00MVWGQX0/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+    "source": "TechBargains",
+    "image": "https://www.techbargains.com/imagery/deals/275103.1796036653.fit_lim.size_125x125.png",
+    "id": "51cfe08d12e87646495f8e00d22bfd9b",
+    "amazon_url": "https://www.amazon.com/dp/B00MVWGQX0?tag=dealsinusa0ab-20",
+    "asin": "B00MVWGQX0",
+    "store": "Amazon",
+    "posted_at": "2026-11-30T06:36:08.055817"
+  },
+  {
+    "title": "Thermos Icon Series Insulated Stainless Steel Beverage Bottle (40oz) $25.13",
+    "price": "$25.13",
+    "source_url": "https://www.amazon.com/gp/product/B0CW77F1FY/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+    "source": "TechBargains",
+    "image": "https://www.techbargains.com/imagery/deals/275170.1796035038.fit_lim.size_125x125.png",
+    "id": "3614d57d3bd309f3b61e616d6f8d3181",
+    "amazon_url": "https://www.amazon.com/dp/B0CW77F1FY?tag=dealsinusa0ab-20",
+    "asin": "B0CW77F1FY",
+    "store": "Amazon",
+    "posted_at": "2026-11-30T06:36:09.055972"
+  },
+  {
+    "title": "Apple 2nd Generation AirTag Tracker $18",
+    "price": "$18",
+    "source_url": "https://www.amazon.com/gp/product/B0GJTFXNRX/ref=ox_sc_act_image_1?smid=ATVPDKIKX0DER&th=1",
+    "source": "TechBargains",
+    "image": "https://www.techbargains.com/imagery/deals/270984.1796036388.fit_lim.size_125x125.jpg",
+    "id": "a21c239da04939dbfcd0ef1527f7f827",
+    "amazon_url": "https://www.amazon.com/dp/B0GJTFXNRX?tag=dealsinusa0ab-20",
+    "asin": "B0GJTFXNRX",
+    "store": "Amazon",
+    "posted_at": "2026-11-30T06:36:11.271317"
+  },
+  {
+    "title": "Apple AirPods Pro 3 Active Noise Cancellation Wireless Earbuds $179",
+    "price": "$179",
+    "source_url": "https://www.amazon.com/gp/product/B0FQFB8FMG/ref=sw_img_1?smid=ATVPDKIKX0DER&psc=1",
+    "source": "TechBargains",
+    "image": "https://www.techbargains.com/imagery/deals/259556.1796035234.fit_lim.size_125x125.jpg",
+    "id": "ffab1fc36e36a05d9d7e2aa181cce0d1",
+    "amazon_url": "https://www.amazon.com/dp/B0FQFB8FMG?tag=dealsinusa0ab-20",
+    "asin": "B0FQFB8FMG",
+    "store": "Amazon",
+    "posted_at": "2026-11-30T06:36:12.271597"
+  },
+  {
+    "title": "Apple iPad 11\" 128GB A16 Chip Liquid Retina Display Tablet $379",
+    "price": "$379",
+    "source_url": "https://www.amazon.com/dp/B0DZ751XN6/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+    "source": "TechBargains",
+    "image": "https://www.techbargains.com/imagery/deals/254674.1796036317.fit_lim.size_125x125.jpg",
+    "id": "7a739b4b1b40a7367649d0d2a34d019a",
+    "amazon_url": "https://www.amazon.com/dp/B0DZ751XN6?tag=dealsinusa0ab-20",
+    "asin": "B0DZ751XN6",
+    "store": "Amazon",
+    "posted_at": "2026-11-30T06:36:13.975233"
+  },
+  {
+    "title": "This Fun UNO Advent Calendar Is Only $9.99 on Amazon (Reg. $25)",
+    "price": "$9.99",
+    "source_url": "https://hip2save.com/deals/uno-advent-calendar/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0G66M12NT.01.LZZZZZZZ.jpg",
+    "id": "563be7072dfae24f40fcba12ab7715c0",
+    "amazon_url": "https://www.amazon.com/dp/B0G66M12NT?tag=dealsinusa0ab-20",
+    "asin": "B0G66M12NT",
+    "store": "Amazon",
+    "posted_at": "2026-11-30T06:36:25.435604"
+  },
+  {
+    "title": "Up to 55% Off Board Games on Amazon | Trouble Game Only $5",
+    "price": "$5",
+    "source_url": "https://hip2save.com/deals/amazon-board-games/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B00D7OAOYI.01.LZZZZZZZ.jpg",
+    "id": "fe61d22ef37babfd6f71581cdcc28357",
+    "amazon_url": "https://www.amazon.com/dp/B00D7OAOYI?tag=dealsinusa0ab-20",
+    "asin": "B00D7OAOYI",
+    "store": "Amazon",
+    "posted_at": "2026-11-30T06:36:28.176173"
+  },
+  {
+    "title": "FOUR Touchland Sprays + Crocs Case Just $31 Shipped on Amazon ($70 Value!)",
+    "price": "$31",
+    "source_url": "https://hip2save.com/deals/amazon-touchland/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0HG3GPHDL.01.LZZZZZZZ.jpg",
+    "id": "a902439946e4f7eb7e3978b6720a5462",
+    "amazon_url": "https://www.amazon.com/dp/B0HG3GPHDL?tag=dealsinusa0ab-20",
+    "asin": "B0HG3GPHDL",
+    "store": "Amazon",
+    "posted_at": "2026-11-30T06:36:29.927231"
+  },
+  {
     "title": "Frigidaire 26lbs Portable Compact Stainless Steel Ice Maker $76.49",
     "price": "$76.49",
     "source_url": "https://www.amazon.com/gp/product/B07JBJWP2W/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
@@ -468,54 +564,6 @@
     "posted_at": "2026-11-29T20:27:30.107849"
   },
   {
-    "title": "Laneige Lip Sleeping Mask Set Just $17.48 Shipped on Amazon (Reg. $24)",
-    "price": "$17.48",
-    "source_url": "https://hip2save.com/deals/laneige-lip-sleeping-mask/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0B9HPYZJH.01.LZZZZZZZ.jpg",
-    "id": "c9e844050bd8538468b68c87576a437b",
-    "amazon_url": "https://www.amazon.com/dp/B0B9HPYZJH?tag=dealsinusa0ab-20",
-    "asin": "B0B9HPYZJH",
-    "store": "Amazon",
-    "posted_at": "2026-11-29T20:27:31.901798"
-  },
-  {
-    "title": "Magic Doodle Writing Tablet 2-Pack Just $5.59 on Amazon",
-    "price": "$5.59",
-    "source_url": "https://hip2save.com/deals/magic-doodle-board/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0BJ6M9ZYW.01.LZZZZZZZ.jpg",
-    "id": "6ffeb1f8610fc64911da6fad4f88ce21",
-    "amazon_url": "https://www.amazon.com/dp/B0BJ6M9ZYW?tag=dealsinusa0ab-20",
-    "asin": "B0BJ6M9ZYW",
-    "store": "Amazon",
-    "posted_at": "2026-11-29T20:27:33.886994"
-  },
-  {
-    "title": "BIC Soleil Razor 4-Pack Just $1.90 Shipped on Amazon (Great for Travel!)",
-    "price": "$1.90",
-    "source_url": "https://hip2save.com/deals/bic-soleil-razors/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B09NC9TNJM.01.LZZZZZZZ.jpg",
-    "id": "f27b5f963ba4b9d50f49e80e1c7d9e10",
-    "amazon_url": "https://www.amazon.com/dp/B09NC9TNJM?tag=dealsinusa0ab-20",
-    "asin": "B09NC9TNJM",
-    "store": "Amazon",
-    "posted_at": "2026-11-29T19:26:23.458743"
-  },
-  {
-    "title": "Rhinestone Bedazzling 32,000-Piece Kit Just $5.59 Shipped on Amazon for Prime Members",
-    "price": "$5.59",
-    "source_url": "https://hip2save.com/deals/amazon-rhinestone-bedazzling-kit/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0GSFR6BLR.01.LZZZZZZZ.jpg",
-    "id": "42880e3c9a14eaa654bf8754518644d7",
-    "amazon_url": "https://www.amazon.com/dp/B0GSFR6BLR?tag=dealsinusa0ab-20",
-    "asin": "B0GSFR6BLR",
-    "store": "Amazon",
-    "posted_at": "2026-11-29T19:26:25.404407"
-  },
-  {
     "title": "Apple AirTag 2nd Generation Tracker (4-Pack) $79",
     "price": "$79",
     "source_url": "https://www.amazon.com/gp/product/B0GJTXVN9Z/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
@@ -696,30 +744,6 @@
     "posted_at": "2026-11-29T17:23:21.110996"
   },
   {
-    "title": "Aprut 150PSI Rechargeable Car Tire Inflator Portable Air Compressor $14.99",
-    "price": "$14.99",
-    "source_url": "https://www.amazon.com/gp/product/B0HFMVXP5M/ref=ox_sc_act_title_1?smid=A1T444JW54L10B&th=1",
-    "source": "TechBargains",
-    "image": "https://www.techbargains.com/imagery/deals/275044.1795988448.fit_lim.size_125x125.jpg",
-    "id": "a5527ff0821c7ab04b765fc9659593ec",
-    "amazon_url": "https://www.amazon.com/dp/B0HFMVXP5M?tag=dealsinusa0ab-20",
-    "asin": "B0HFMVXP5M",
-    "store": "Amazon",
-    "posted_at": "2026-11-29T17:23:22.376325"
-  },
-  {
-    "title": "Google Play $100 eGift Card + $10 Amazon Promo Credit for $100",
-    "price": "$100",
-    "source_url": "https://www.amazon.com/dp/B0GTZQQSSF",
-    "source": "TechBargains",
-    "image": "https://www.techbargains.com/imagery/deals/68780.1795988389.fit_lim.size_125x125.jpg",
-    "id": "bd783b961b1ac12d8ea450ad7974dbc3",
-    "amazon_url": "https://www.amazon.com/dp/B0GTZQQSSF?tag=dealsinusa0ab-20",
-    "asin": "B0GTZQQSSF",
-    "store": "Amazon",
-    "posted_at": "2026-11-29T17:23:23.376475"
-  },
-  {
     "title": "Apple iPad mini 128GB A20 Pro 8.5\" OLED WiFi Tablet $599",
     "price": "$599",
     "source_url": "https://www.amazon.com/gp/product/B0HPC1JLCQ/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
@@ -804,18 +828,6 @@
     "posted_at": "2026-11-28T23:06:35.348933"
   },
   {
-    "title": "Apple $100 eGift Card with $15 Amazon Gift Card for $100",
-    "price": "$100",
-    "source_url": "https://www.amazon.com/promotion/psp/A3H4M7R4XXJML0",
-    "source": "TechBargains",
-    "image": "https://www.techbargains.com/imagery/deals/82246.1795891301.fit_lim.size_125x125.png",
-    "id": "35840eefc4c61209189c7225d9642882",
-    "amazon_url": "https://www.amazon.com/dp/B0DVBL912R?tag=dealsinusa0ab-20",
-    "asin": "B0DVBL912R",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T19:02:37.948208"
-  },
-  {
     "title": "Apple AirPods Pro 3 Active Noise Cancellation Wireless Earbuds $149.00",
     "price": "$149.00",
     "source_url": "https://www.amazon.com/gp/product/B0FQFB8FMG/ref=sw_img_1?smid=ATVPDKIKX0DER&psc=1",
@@ -826,18 +838,6 @@
     "asin": "B0FQFB8FMG",
     "store": "Amazon",
     "posted_at": "2026-11-28T15:59:15.186980"
-  },
-  {
-    "title": "Apple iPad 11\" 128GB A16 Chip Liquid Retina Display Tablet $379",
-    "price": "$379",
-    "source_url": "https://www.amazon.com/gp/product/B0DZ77D5HL/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
-    "source": "TechBargains",
-    "image": "https://www.techbargains.com/imagery/deals/254674.1795890953.fit_lim.size_125x125.png",
-    "id": "1a584dbc60584a4820511593c410277b",
-    "amazon_url": "https://www.amazon.com/dp/B0DZ77D5HL?tag=dealsinusa0ab-20",
-    "asin": "B0DZ77D5HL",
-    "store": "Amazon",
-    "posted_at": "2026-11-28T14:57:45.895032"
   },
   {
     "title": "Spirograph Jr. Jumbo Sized Gears Classic Retro Toy \u2013 Just $13.05!",
