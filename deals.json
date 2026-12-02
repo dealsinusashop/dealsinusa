@@ -1,5 +1,53 @@
 [
   {
+    "title": "Orgain Protein Powder Tub Only $13.98 Shipped on Amazon (Reg. $24)",
+    "price": "$13.98",
+    "source_url": "https://hip2save.com/deals/orgain-protein-powder/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B01BGQ1HMQ.01.LZZZZZZZ.jpg",
+    "id": "c013cd42820dbb20d2d1b6b964bc0c02",
+    "amazon_url": "https://www.amazon.com/dp/B01BGQ1HMQ?tag=dealsinusa0ab-20",
+    "asin": "B01BGQ1HMQ",
+    "store": "Amazon",
+    "posted_at": "2026-12-01T21:19:23.030104"
+  },
+  {
+    "title": "Metal Kitchen Shears 3-Pack Only $9.99 on Amazon",
+    "price": "$9.99",
+    "source_url": "https://hip2save.com/deals/metal-kitchen-shears/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0C2CLQW34.01.LZZZZZZZ.jpg",
+    "id": "cd97191e9f84db58f335a67ea5840381",
+    "amazon_url": "https://www.amazon.com/dp/B0C2CLQW34?tag=dealsinusa0ab-20",
+    "asin": "B0C2CLQW34",
+    "store": "Amazon",
+    "posted_at": "2026-12-01T21:19:24.465354"
+  },
+  {
+    "title": "Amazon Grocery Canned Pumpkin Only $1 Shipped",
+    "price": "$1",
+    "source_url": "https://hip2save.com/deals/amazon-grocery-pumpkin/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0D1LG7TQ7.01.LZZZZZZZ.jpg",
+    "id": "f489bf943f639084262cc7905549ccc9",
+    "amazon_url": "https://www.amazon.com/dp/B0D1LG7TQ7?tag=dealsinusa0ab-20",
+    "asin": "B0D1LG7TQ7",
+    "store": "Amazon",
+    "posted_at": "2026-12-01T21:19:25.867092"
+  },
+  {
+    "title": "Jet-Puffed Marshmallow Bits Shaker Only $1.42 Shipped on Amazon",
+    "price": "$1.42",
+    "source_url": "https://hip2save.com/deals/jet-puffed-marshmallow-bits/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0G8QNFS9Z.01.LZZZZZZZ.jpg",
+    "id": "9fa39af03b8e5942d573ece8aa0369ea",
+    "amazon_url": "https://www.amazon.com/dp/B0G8QNFS9Z?tag=dealsinusa0ab-20",
+    "asin": "B0G8QNFS9Z",
+    "store": "Amazon",
+    "posted_at": "2026-12-01T21:19:27.624634"
+  },
+  {
     "title": "Your New Favorite Bra Is Only $8 on Amazon (Includes Plus Sizes)",
     "price": "$8",
     "source_url": "https://hip2save.com/deals/oeak-jelly-bra/",
@@ -34,18 +82,6 @@
     "asin": "B071J7HQM2",
     "store": "Amazon",
     "posted_at": "2026-12-01T20:18:31.864710"
-  },
-  {
-    "title": "21\" x 14\" Epicurean Pizza Peel w/ Basic Handle (Natural) $15.45",
-    "price": "$15.45",
-    "source_url": "https://slickdeals.net/f/20456097-epicurean-pizza-peel-21-x-14-inch-natural-15-47-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "source": "Slickdeals",
-    "image": "https://static.slickdealscdn.com/attachment/3/4/0/4/3/1/7/8/300x300/22731198.thumb",
-    "id": "b52cf7c20ea379e3854d38392a2f9a54",
-    "amazon_url": "https://www.amazon.com/dp/B000PRI3TS?tag=dealsinusa0ab-20",
-    "asin": "B000PRI3TS",
-    "store": "Amazon",
-    "posted_at": "2026-12-01T19:17:04.418815"
   },
   {
     "title": "Chapstick Holiday 4-Pack Gift Set Just $3.75 Shipped on Amazon (Reg. $7)",
@@ -610,18 +646,6 @@
     "asin": "B0F4XRNTWX",
     "store": "Amazon",
     "posted_at": "2026-12-01T13:10:54.687092"
-  },
-  {
-    "title": "Quaker Oatmeal Cereal 3-Pack Only $5 Shipped on Amazon ($1.67 Each)",
-    "price": "$5",
-    "source_url": "https://hip2save.com/deals/quaker-oatmeal-squares-cereal/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B079RPBQ4R.01.LZZZZZZZ.jpg",
-    "id": "8922e5658c62008860b6b7bcb624c5c8",
-    "amazon_url": "https://www.amazon.com/dp/B079RPBQ4R?tag=dealsinusa0ab-20",
-    "asin": "B079RPBQ4R",
-    "store": "Amazon",
-    "posted_at": "2026-12-01T13:10:57.423723"
   },
   {
     "title": "EcoFlow launches new 256Wh RIVER 260 Gen4 + 512Wh RIVER 520 Gen4 power stations from $229 (Up to $260 off)",
