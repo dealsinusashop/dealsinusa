@@ -1,5 +1,29 @@
 [
   {
+    "title": "Frito-Lay Chips 18-Pack Just $6.49 Shipped on Amazon",
+    "price": "$6.49",
+    "source_url": "https://hip2save.com/deals/frito-lay-variety-pack/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B09J1Q5PD2.01.LZZZZZZZ.jpg",
+    "id": "a79441259dcfce0400e0a9566f8525bd",
+    "amazon_url": "https://www.amazon.com/dp/B09J1Q5PD2?tag=dealsinusa0ab-20",
+    "asin": "B09J1Q5PD2",
+    "store": "Amazon",
+    "posted_at": "2026-12-13T23:16:50.300907"
+  },
+  {
+    "title": "Squishmallows from $5 on Amazon | KPop Demon Hunters, Star Wars & More",
+    "price": "$5",
+    "source_url": "https://hip2save.com/deals/squishmallows-amazon/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0FK5R6MHN.01.LZZZZZZZ.jpg",
+    "id": "b8d24ae16756873645793db232d73429",
+    "amazon_url": "https://www.amazon.com/dp/B0FK5R6MHN?tag=dealsinusa0ab-20",
+    "asin": "B0FK5R6MHN",
+    "store": "Amazon",
+    "posted_at": "2026-12-13T23:16:52.358143"
+  },
+  {
     "title": "Sourdough Bread Proofing Basket Set Only $17.49 Shipped on Amazon (Reg. $39)",
     "price": "$17.49",
     "source_url": "https://hip2save.com/deals/sourdough-proofing-basket/",
@@ -514,30 +538,6 @@
     "asin": "B074N4BYPW",
     "store": "Amazon",
     "posted_at": "2026-12-13T15:10:47.837212"
-  },
-  {
-    "title": "Kids Headband Headphones Only $12.95 on Amazon (Perfect for Holiday Travel!)",
-    "price": "$12.95",
-    "source_url": "https://hip2save.com/deals/amazon-kids-bluetooth-headband/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0HSX46GKL.01.LZZZZZZZ.jpg",
-    "id": "8943f1bb0c4e04111cc6c15832b0ff2d",
-    "amazon_url": "https://www.amazon.com/dp/B0HSX46GKL?tag=dealsinusa0ab-20",
-    "asin": "B0HSX46GKL",
-    "store": "Amazon",
-    "posted_at": "2026-12-13T15:10:53.053664"
-  },
-  {
-    "title": "Kids Telescope w/ Up to 40x Magnification Only $22.99 on Amazon (Reg. $50!)",
-    "price": "$22.99",
-    "source_url": "https://hip2save.com/deals/amazon-telescope/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0HF3RZZD6.01.LZZZZZZZ.jpg",
-    "id": "ff792be58036827af1ec7c8a515985a5",
-    "amazon_url": "https://www.amazon.com/dp/B0HF3RZZD6?tag=dealsinusa0ab-20",
-    "asin": "B0HF3RZZD6",
-    "store": "Amazon",
-    "posted_at": "2026-12-13T15:10:54.737773"
   },
   {
     "title": "Owala FreeSip Tumblers & Water Bottles From $17.66 on Amazon (Reg. $35)!",
