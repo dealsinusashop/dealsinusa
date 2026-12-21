@@ -1,5 +1,41 @@
 [
   {
+    "title": "Neutrogena Facial Cleansing Bar Just $1 Shipped on Amazon",
+    "price": "$1",
+    "source_url": "https://hip2save.com/deals/neutrogena-facial-bar/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B000052YLN.01.LZZZZZZZ.jpg",
+    "id": "791d3397e347ad9e98a71ac77bfdbb03",
+    "amazon_url": "https://www.amazon.com/dp/B000052YLN?tag=dealsinusa0ab-20",
+    "asin": "B000052YLN",
+    "store": "Amazon",
+    "posted_at": "2026-12-20T23:43:50.404499"
+  },
+  {
+    "title": "Travel Sewing Kit Only $4.75 on Amazon (Reg. $10)",
+    "price": "$4.75",
+    "source_url": "https://hip2save.com/deals/artika-sewing-kit/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B015KM765Y.01.LZZZZZZZ.jpg",
+    "id": "bde1e9e151ed6c214f4dc399bb099e54",
+    "amazon_url": "https://www.amazon.com/dp/B015KM765Y?tag=dealsinusa0ab-20",
+    "asin": "B015KM765Y",
+    "store": "Amazon",
+    "posted_at": "2026-12-20T23:43:52.159583"
+  },
+  {
+    "title": "Rechargeable Hand Warmers ONLY $6.99 Shipped for Amazon Prime Members",
+    "price": "$6.99",
+    "source_url": "https://hip2save.com/deals/amazon-hand-warmer/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0HD62VT14.01.LZZZZZZZ.jpg",
+    "id": "cba0ec8d53838c87adcbd2246d23830a",
+    "amazon_url": "https://www.amazon.com/dp/B0HD62VT14?tag=dealsinusa0ab-20",
+    "asin": "B0HD62VT14",
+    "store": "Amazon",
+    "posted_at": "2026-12-20T23:43:53.988007"
+  },
+  {
     "title": "Jet-Puffed Marshmallow Bits Shaker Just $1.23 Shipped on Amazon",
     "price": "$1.23",
     "source_url": "https://hip2save.com/deals/jet-puffed-marshmallow-bits/",
@@ -370,18 +406,6 @@
     "asin": "B0DNFNMTPN",
     "store": "Amazon",
     "posted_at": "2026-12-20T15:38:09.943287"
-  },
-  {
-    "title": "Kids Video Walkie Talkies Just $6.99 on Amazon",
-    "price": "$6.99",
-    "source_url": "https://hip2save.com/deals/kids-video-walkie-talkies/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0HJ79K9QQ.01.LZZZZZZZ.jpg",
-    "id": "3f6e6a99ed7cf2c8b7487de6392e88fa",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ79K9QQ?tag=dealsinusa0ab-20",
-    "asin": "B0HJ79K9QQ",
-    "store": "Amazon",
-    "posted_at": "2026-12-20T15:38:16.591336"
   },
   {
     "title": "Minthouz 4-in-1 100W GaN USB-C Charger Block $11.99",
