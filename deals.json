@@ -1,5 +1,29 @@
 [
   {
+    "title": "Amazon Grocery 32oz Broth JUST $1 Shipped",
+    "price": "$1",
+    "source_url": "https://hip2save.com/deals/amazon-grocery-broth/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0BZQV8CMK.01.LZZZZZZZ.jpg",
+    "id": "a600fa2edadfd93bd20b8686f8a9b653",
+    "amazon_url": "https://www.amazon.com/dp/B0BZQV8CMK?tag=dealsinusa0ab-20",
+    "asin": "B0BZQV8CMK",
+    "store": "Amazon",
+    "posted_at": "2026-12-23T23:45:19.497933"
+  },
+  {
+    "title": "40% Off Sol de Janeiro Limited-Edition Candles on Amazon",
+    "price": "$28.80",
+    "source_url": "https://hip2save.com/deals/sol-de-janeiro-candles/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0H7T3VTP5.01.LZZZZZZZ.jpg",
+    "id": "45ca9fe0eb7f927e976931dc73a2bb40",
+    "amazon_url": "https://www.amazon.com/dp/B0H7T3VTP5?tag=dealsinusa0ab-20",
+    "asin": "B0H7T3VTP5",
+    "store": "Amazon",
+    "posted_at": "2026-12-23T23:45:21.402090"
+  },
+  {
     "title": "Swiss Miss Hot Chocolate 30-Pack ONLY $6.82 Shipped on Amazon (Reg. $9)",
     "price": "$6.82",
     "source_url": "https://hip2save.com/deals/swiss-miss-hot-chocolate/",
@@ -694,30 +718,6 @@
     "asin": "B005IGQPU0",
     "store": "Amazon",
     "posted_at": "2026-12-23T16:38:58.493691"
-  },
-  {
-    "title": "Up to 45% off Native Pet Supplements on Amazon",
-    "price": "$46.99",
-    "source_url": "https://hip2save.com/deals/native-pet/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0GZJ74HMS.01.LZZZZZZZ.jpg",
-    "id": "3c04e345b7c7397d350687de37ac75d4",
-    "amazon_url": "https://www.amazon.com/dp/B0GZJ74HMS?tag=dealsinusa0ab-20",
-    "asin": "B0GZJ74HMS",
-    "store": "Amazon",
-    "posted_at": "2026-12-23T16:39:00.299013"
-  },
-  {
-    "title": "Women\u2019s Yoga Pants with Pockets Just $5.99 on Amazon",
-    "price": "$5.99",
-    "source_url": "https://hip2save.com/deals/walifrey-womens-yoga-pants/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0FSCX291C.01.LZZZZZZZ.jpg",
-    "id": "62c958287081a37f8a8c0eedff071214",
-    "amazon_url": "https://www.amazon.com/dp/B0FSCX291C?tag=dealsinusa0ab-20",
-    "asin": "B0FSCX291C",
-    "store": "Amazon",
-    "posted_at": "2026-12-23T16:39:01.670327"
   },
   {
     "title": "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
