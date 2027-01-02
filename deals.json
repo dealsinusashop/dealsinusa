@@ -1,5 +1,41 @@
 [
   {
+    "title": "Stackable Savings on Charmin Toilet Paper on Amazon",
+    "price": "$15",
+    "source_url": "https://hip2save.com/deals/charmin-toilet-paper/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0FFPK1SQC.01.LZZZZZZZ.jpg",
+    "id": "6d2c08faa7f7303fcb7580a694fdde2e",
+    "amazon_url": "https://www.amazon.com/dp/B0FFPK1SQC?tag=dealsinusa0ab-20",
+    "asin": "B0FFPK1SQC",
+    "store": "Amazon",
+    "posted_at": "2027-01-01T20:35:16.175189"
+  },
+  {
+    "title": "Christmas Tree Storage Bag Only $9 on Amazon (Reg. $16)",
+    "price": "$9",
+    "source_url": "https://hip2save.com/deals/christmas-tree-storage/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0HKFMR5VC.01.LZZZZZZZ.jpg",
+    "id": "184330ec9594d46820c8544e15fa591f",
+    "amazon_url": "https://www.amazon.com/dp/B0HKFMR5VC?tag=dealsinusa0ab-20",
+    "asin": "B0HKFMR5VC",
+    "store": "Amazon",
+    "posted_at": "2027-01-01T20:35:18.064271"
+  },
+  {
+    "title": "Albanese Cupid\u2019s Cubs Valentine\u2019s Gummi Bears 18-Pack Only $3.79 on Amazon",
+    "price": "$3.79",
+    "source_url": "https://hip2save.com/deals/albanese-gummi-bears/",
+    "source": "Hip2Save",
+    "image": "https://www.amazon.com/images/P/B0F1CF2XP5.01.LZZZZZZZ.jpg",
+    "id": "d87122a6473cc7e31fef2a8c1f44d540",
+    "amazon_url": "https://www.amazon.com/dp/B0F1CF2XP5?tag=dealsinusa0ab-20",
+    "asin": "B0F1CF2XP5",
+    "store": "Amazon",
+    "posted_at": "2027-01-01T20:35:19.900905"
+  },
+  {
     "title": "Cascade Dishwasher Pods 47-Count Only $8.52 Shipped on Amazon (Reg. $20)",
     "price": "$8.52",
     "source_url": "https://hip2save.com/deals/cascade-dishwasher-pods/",
@@ -706,30 +742,6 @@
     "asin": "B0BW8JBY4V",
     "store": "Amazon",
     "posted_at": "2027-01-01T12:28:18.564629"
-  },
-  {
-    "title": "Snow Tube w/ Backrest Just $29.99 Shipped on Amazon (Reg. $70)",
-    "price": "$29.99",
-    "source_url": "https://hip2save.com/deals/snow-tubes/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0HJ5W8ZFC.01.LZZZZZZZ.jpg",
-    "id": "233fc950449a456ff8106bc3277b79de",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ5W8ZFC?tag=dealsinusa0ab-20",
-    "asin": "B0HJ5W8ZFC",
-    "store": "Amazon",
-    "posted_at": "2027-01-01T11:27:03.423685"
-  },
-  {
-    "title": "Three-Layer Jewelry Box w/ Glass Top Just $10 on Amazon",
-    "price": "$10",
-    "source_url": "https://hip2save.com/deals/amazon-jewelry-box/",
-    "source": "Hip2Save",
-    "image": "https://www.amazon.com/images/P/B0FW8P948C.01.LZZZZZZZ.jpg",
-    "id": "e88db6169684f18b4156a3d99dbe8e29",
-    "amazon_url": "https://www.amazon.com/dp/B0FW8P948C?tag=dealsinusa0ab-20",
-    "asin": "B0FW8P948C",
-    "store": "Amazon",
-    "posted_at": "2027-01-01T11:27:05.220306"
   },
   {
     "title": "Wearable Heated Blanket Only $34.99 Shipped on Amazon (Reg. $100)",
